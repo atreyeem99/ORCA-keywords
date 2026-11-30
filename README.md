@@ -1057,3 +1057,4 @@
 - `VerySlowConv` Selects appropriate SCF converger criteria for very difficult cases.
 - `SORCI` Spectroscopy oriented CI
 - `NMRSpectrum true` request simulation of NMR spectrum
+- `PLOTS` Control of plot generation
