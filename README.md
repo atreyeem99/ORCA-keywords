@@ -1058,3 +1058,4 @@
 - `SORCI` Spectroscopy oriented CI
 - `NMRSpectrum true` request simulation of NMR spectrum
 - `PLOTS` Control of plot generation
+- `EasyConv` Assumes no convergence problems.
