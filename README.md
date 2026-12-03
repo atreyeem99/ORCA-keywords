@@ -1060,3 +1060,4 @@
 - `PLOTS` Control of plot generation
 - `EasyConv` Assumes no convergence problems.
 -  `ALPB(water)` use implicit solvation, solvent water,  ALPB with water  can also be defined in the xtb block
+- `ESD(PHOS)` phosphorescence calculation
