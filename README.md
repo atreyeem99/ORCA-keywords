@@ -1063,3 +1063,4 @@
 - `ESD(PHOS)` phosphorescence calculation
 - `MP2-F12` MP2 with F12 correction
 - `CIPSI` Control of Iterative-Configuration Expansion Configuration Interaction calculation
+- `SORCI` Spectroscopy oriented CI
