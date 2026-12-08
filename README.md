@@ -1065,3 +1065,4 @@
 - `CIPSI` Control of Iterative-Configuration Expansion Configuration Interaction calculation
 - `SORCI` Spectroscopy oriented CI
 - `CIPSI` Control of Iterative-Configuration Expansion Configuration Interaction calculation
+- `STRONGSCF` Selects strong SCF convergence
