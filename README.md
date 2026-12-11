@@ -1068,3 +1068,4 @@
 - `STRONGSCF` Selects strong SCF convergence
 - `Printbasis` Print the basis set in input format.
 - `PATOM` Selects the polarized atoms guess
+- `ESD(FLUOR)` Fluorescence rate calculation
