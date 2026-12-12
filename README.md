@@ -1069,3 +1069,4 @@
 - `Printbasis` Print the basis set in input format.
 - `PATOM` Selects the polarized atoms guess
 - `ESD(FLUOR)` Fluorescence rate calculation
+- `FASTDER` Use the fast derivatives algorithm?
