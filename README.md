@@ -1071,3 +1071,4 @@
 - `ESD(FLUOR)` Fluorescence rate calculation
 - `FASTDER` Use the fast derivatives algorithm?
 - `AMFI-A` Invokes the AMFI-A treatment of the spin-orbit coupling operator.
+- `PLOTS` Control of plot generation
