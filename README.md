@@ -1075,3 +1075,4 @@
 - `EPRNMR` Control of EPR and NMR calculations
 - `decorr` for double hybrid functional
 - `alpha1 value` Constant part of K integral parameter alpha
+- `TDIP` ustom transition dipole
