@@ -1076,3 +1076,4 @@
 - `decorr` for double hybrid functional
 - `alpha1 value` Constant part of K integral parameter alpha
 - `TDIP` ustom transition dipole
+- `ZEF-SOC` Uses e↵ective nuclear charges for the spin-orbit coupling operator.
