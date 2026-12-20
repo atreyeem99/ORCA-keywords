@@ -1077,3 +1077,4 @@
 - `alpha1 value` Constant part of K integral parameter alpha
 - `TDIP` ustom transition dipole
 - `ZEF-SOC` Uses e↵ective nuclear charges for the spin-orbit coupling operator.
+- `CIM` Control of Cluster In Molecules calculations
