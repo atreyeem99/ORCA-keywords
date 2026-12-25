@@ -1082,3 +1082,4 @@
 - `Delta` The DELTA lineshape might lead to a correlation function that oscillates forever, so please take care with that option.
 - `T_Bond` Thresh that classifies orbitals in bond-like at the printing
 - `LOOSE-NEB-TS` corresponds to the actual NEB-TS defaults,
+- `USEJ` Consider Duschinsky rotations
