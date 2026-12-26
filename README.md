@@ -1083,3 +1083,4 @@
 - `T_Bond` Thresh that classifies orbitals in bond-like at the printing
 - `LOOSE-NEB-TS` corresponds to the actual NEB-TS defaults,
 - `USEJ` Consider Duschinsky rotations
+- `Mode sTDA` Invokes a sTDA calculation
