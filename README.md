@@ -1085,3 +1085,4 @@
 - `USEJ` Consider Duschinsky rotations
 - `Mode sTDA` Invokes a sTDA calculation
 - `DELTA` lineshape might lead to a correlation function that oscillates forever, so please take care with that option.
+- `PLOTS` Control of plot generation
