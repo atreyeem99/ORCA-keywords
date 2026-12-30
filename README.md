@@ -1087,3 +1087,4 @@
 - `DELTA` lineshape might lead to a correlation function that oscillates forever, so please take care with that option.
 - `PLOTS` Control of plot generation
 - `REL` Control of relativistic options
+- `SPECRES` The resolution of the spectrum can be modified with the SPECRES flag.
