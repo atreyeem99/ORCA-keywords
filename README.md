@@ -1089,3 +1089,4 @@
 - `REL` Control of relativistic options
 - `SPECRES` The resolution of the spectrum can be modified with the SPECRES flag.
 - `RSteps and LSteps` specify the number of steps in positive and negative direction along each mode in the list.
+- `OCC` Localize the occupied space
